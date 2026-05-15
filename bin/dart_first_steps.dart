@@ -1,5 +1,5 @@
-import 'package:dart_first_steps/data_types/data_record.dart';
+import 'package:dart_first_steps/classes/enums.dart';
 
 void main(List<String> arguments) {
-  recordType();
+  enums();
 }
